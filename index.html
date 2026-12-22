@@ -6,35 +6,34 @@
 <title>China Venture — Progress & Direction</title>
 <style>
   :root{
-    --ink:#233044; --soft:#5b6b83; --line:#e7ecf3;
-    --paper:#fbfaf7; --card:#ffffff;
-    --c1:#0e7c66; --c2:#c47f17; --c3:#3b6fb5; --c4:#b3543f; --c5:#7a5fa0;
-    --bg1:#e8f4ef; --bg2:#fdf3e3; --bg3:#eaf1fa; --bg4:#f9ece8; --bg5:#f1ecf8;
+    --espresso:#3a2a1e; --roast:#5d4033; --caramel:#b07b4f; --honey:#d9a05b;
+    --cream:#f6efe3; --latte:#fbf7ef; --card:#fffdf9; --line:#e9dfd0; --soft:#7a6a58;
+    --good:#4a7c59; --warn:#a9552f;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
   body{
     font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
-    background:var(--paper); color:var(--ink);
+    background:var(--latte); color:var(--espresso);
     line-height:1.55; -webkit-font-smoothing:antialiased;
   }
-  /* decorative top band */
+  /* decorative top band — crema pour */
   .hero{
     position:relative; overflow:hidden;
-    background:linear-gradient(135deg,#0e7c66 0%,#3b6fb5 55%,#7a5fa0 100%);
+    background:linear-gradient(135deg,var(--espresso) 0%,var(--roast) 45%,var(--caramel) 80%,var(--honey) 100%);
     color:#fff; padding:64px 22px 72px; border-radius:0 0 34px 34px;
   }
-  .hero svg.deco{position:absolute; opacity:.16; pointer-events:none;}
+  .hero svg.deco{position:absolute; opacity:.14; pointer-events:none;}
   .hero h1{font-size:1.75rem; font-weight:800; letter-spacing:.2px; margin-bottom:10px;}
-  .hero p{max-width:620px; font-size:1rem; color:#eef7f3;}
+  .hero p{max-width:620px; font-size:1rem; color:#f7ead8;}
   .chip{
-    display:inline-block; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.35);
+    display:inline-block; background:rgba(255,255,255,.15); border:1px solid rgba(255,255,255,.35);
     border-radius:999px; padding:4px 14px; font-size:.8rem; margin-bottom:18px; letter-spacing:.4px;
   }
   main{max-width:680px; margin:0 auto; padding:26px 18px 60px;}
   section.block{margin-top:34px;}
   h2.sec{
-    font-size:1.15rem; font-weight:800; color:var(--ink);
+    font-size:1.15rem; font-weight:800; color:var(--espresso);
     display:flex; align-items:center; gap:10px; margin-bottom:6px;
   }
   h2.sec .dot{width:12px; height:12px; border-radius:4px; flex:none;}
@@ -43,10 +42,10 @@
   /* expandable cards */
   details{
     background:var(--card); border:1px solid var(--line); border-radius:18px;
-    margin:12px 0; overflow:hidden; box-shadow:0 2px 10px rgba(35,48,68,.05);
+    margin:12px 0; overflow:hidden; box-shadow:0 2px 10px rgba(58,42,30,.06);
     transition:box-shadow .2s;
   }
-  details[open]{box-shadow:0 6px 22px rgba(35,48,68,.10);}
+  details[open]{box-shadow:0 6px 22px rgba(58,42,30,.12);}
   summary{
     list-style:none; cursor:pointer; display:flex; align-items:center; gap:14px;
     padding:16px 18px; font-weight:700; font-size:1rem;
@@ -55,29 +54,29 @@
   summary .icon{
     width:44px; height:44px; border-radius:14px; flex:none;
     display:flex; align-items:center; justify-content:center; font-size:1.35rem;
+    background:var(--cream);
   }
   summary .arrow{
     margin-left:auto; flex:none; width:26px; height:26px; border-radius:50%;
-    background:var(--paper); border:1px solid var(--line);
+    background:var(--cream); border:1px solid var(--line);
     display:flex; align-items:center; justify-content:center;
     transition:transform .25s ease; color:var(--soft); font-size:.8rem;
   }
   details[open] .arrow{transform:rotate(90deg);}
-  .body{padding:2px 18px 20px 76px; color:var(--ink); font-size:.93rem;}
+  .body{padding:2px 18px 20px 76px; color:var(--espresso); font-size:.93rem;}
   .body p{margin:8px 0;}
   .tag-row{display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 4px;}
-  .tag{
-    font-size:.78rem; padding:4px 12px; border-radius:999px; font-weight:600;
-  }
+  .tag{font-size:.78rem; padding:4px 12px; border-radius:999px; font-weight:600; background:var(--cream); color:var(--roast);}
+  .tag.hot{background:#f3e2c8; color:var(--warn);}
   .ratio{
-    background:var(--paper); border:1px dashed var(--line); border-radius:12px;
-    padding:10px 14px; margin:10px 0; font-weight:700; color:var(--c1); font-size:.92rem;
+    background:var(--cream); border:1px dashed var(--caramel); border-radius:12px;
+    padding:10px 14px; margin:10px 0; font-weight:700; color:var(--roast); font-size:.92rem;
   }
+  .ratio.pending{color:var(--soft); border-color:var(--line);}
   .kv{margin:10px 0;}
   .kv b{display:block; font-size:.8rem; text-transform:uppercase; letter-spacing:.6px; color:var(--soft); margin-bottom:2px;}
   .stages{margin:8px 0 0; padding-left:18px;}
   .stages li{margin:4px 0;}
-
   footer{
     margin-top:48px; text-align:center; color:var(--soft); font-size:.82rem;
     border-top:1px solid var(--line); padding-top:22px;
@@ -97,40 +96,37 @@
   </svg>
   <div class="chip">PROGRESS REPORT · DECEMBER 2026</div>
   <h1>China Venture<br>Where the research stands</h1>
-  <p>A summary of the business opportunities explored, the ones that earned a place on the shortlist, and the direction we are moving in.</p>
+  <p>A summary of the businesses selected, the ways they reach the market, and the direction we are moving in.</p>
 </div>
 
 <main>
 
   <section class="block">
-    <h2 class="sec"><span class="dot" style="background:var(--c3)"></span>Introduction</h2>
+    <h2 class="sec"><span class="dot" style="background:var(--caramel)"></span>Introduction</h2>
     <p class="lede">
-      Over recent weeks we researched starting a small business in China as the foundation for relocating there.
-      Dozens of possibilities were screened; most fell away on capital, scale, language or margin.
-      Four businesses survived — each one producible, brandable, and compatible with running it ourselves.
-      This page lays out each one: what it is, why it works, what to avoid, and how it grows.
+      This is a progress report on ongoing research, not a finished plan.
+      After screening many possibilities, four product lines currently stand out — coffee, a fusion bakery, juice &amp; plant drinks, and packaged foods — sold through three shared distribution channels.
+      What follows is the headline of what we have found so far; a large body of supporting numbers sits behind it, and the picture is still being tested and refined.
+      Nothing here is final, and every direction remains open to change as the work continues.
     </p>
   </section>
 
   <section class="block">
-    <h2 class="sec"><span class="dot" style="background:var(--c1)"></span>The shortlist — four businesses that survived</h2>
-    <p class="lede">Production-first businesses: we make a product, own a brand, and sell it online — with the option of a small outlet on the side. Income figures are expected ranges for a first-year operation, expressed as investment vs. monthly net.</p>
+    <h2 class="sec"><span class="dot" style="background:var(--roast)"></span>The four lines of business</h2>
+    <p class="lede">Production-first: we make the product, own the brand, and sell it through our own channels. Income figures are expected ranges for a first-year operation, expressed as investment vs. monthly net; the numbers for the first two lines are researched, the other two are not yet evaluated.</p>
 
-    <details open>
-      <summary><span class="icon" style="background:var(--bg1)">☕</span>1 · Specialty coffee roastery<span class="arrow">▶</span></summary>
+    <details>
+      <summary><span class="icon">☕</span>1 · Specialty coffee roastery<span class="arrow">▶</span></summary>
       <div class="body">
-        <p>Roasting Chinese-grown (Yunnan) and imported green beans under our own brand, sold as roasted bags online to China's fast-growing home-brewing public.</p>
-        <div class="tag-row">
-          <span class="tag" style="background:var(--bg1); color:var(--c1)">PROFIT ENGINE</span>
-          <span class="tag" style="background:var(--bg3); color:var(--c3)">FASTEST-GROWING CONSUMER MARKET</span>
-        </div>
+        <p>Roasting Chinese-grown (Yunnan) and imported green beans under our own brand, sold as roasted bags to China's fast-growing home-brewing public.</p>
+        <div class="tag-row"><span class="tag hot">PROFIT ENGINE</span><span class="tag">HIGHEST PRIORITY</span></div>
         <div class="ratio">Expected: invest 100k → roughly 10–13k net per month at steady state</div>
-        <div class="kv"><b>Why it works</b>Coffee went from foreign drink to mass habit in a few years; the market is growing double digits annually, and the home-brewing segment buys exactly what we would make — branded roasted beans.</div>
+        <div class="kv"><b>Why it works</b>Coffee went from foreign drink to mass habit in a few years; the market grows double digits annually, and the home-brewing segment buys exactly what we would make — branded roasted beans.</div>
         <div class="kv"><b>Success criteria</b>A distinctive flavour line, honest freshness (small batches), and content-driven online selling instead of paid ads.</div>
-        <div class="kv"><b>Failure points to avoid</b>Competing on price with industrial brands; wholesale commodity trading (thin and volatile); heavy paid advertising.</div>
-        <div class="kv"><b>Growth</b>From online retail to cafés and hotels buying our beans, then a flagship outlet — the brand grows into the shop, not the other way round.</div>
-        <div class="kv"><b>Our roles</b>At the start: roasting is learned and initially done hands-on (small batches), while brand, product line and the online shop are ours. As it grows: a trained roaster runs production, and both of us move to management, sourcing and the online business only — nobody stands at a roaster at sixty.</div>
-        <div class="kv"><b>Working around the language</b>Almost none of this business needs spoken Chinese: suppliers are met at origin with fixed price lists, equipment is digital, customers are met through the shop and delivery platforms. AI translation covers contracts and paperwork. The one place a Chinese speaker helps is early supplier visits — solved with a part-time local assistant.</div>
+        <div class="kv"><b>Failure points to avoid</b>Competing on price with industrial brands; wholesale commodity trading; heavy paid advertising.</div>
+        <div class="kv"><b>Growth</b>Online retail → cafés and hotels buying our beans → a flagship outlet. The brand grows into the shop, not the other way round.</div>
+        <div class="kv"><b>Our roles</b>Start: small-batch roasting learned hands-on, brand and online shop ours. Growth: a trained roaster runs production; we move to management, sourcing and the online business only.</div>
+        <div class="kv"><b>Language</b>Screen-first: origin suppliers with fixed price lists, digital equipment, customers through the shop and delivery platforms. AI translation covers paperwork.</div>
         <div class="kv"><b>Time to set up</b>About 3–4 months from licensing to first sales.</div>
         <ul class="stages">
           <li>Stage 1 — licence, roaster, first three products, online shop.</li>
@@ -141,98 +137,95 @@
     </details>
 
     <details>
-      <summary><span class="icon" style="background:var(--bg4)">🥟</span>2 · Fusion bakery — Levantine &amp; Latin meets Chinese<span class="arrow">▶</span></summary>
+      <summary><span class="icon">🥟</span>2 · Fusion bakery — Levantine &amp; Latin meets Chinese<span class="arrow">▶</span></summary>
       <div class="body">
-        <p>A production kitchen making manakeesh, empanadas and arepas with Chinese-local toppings and fillings — sold frozen in supermarkets and online, heated fresh at a kiosk or small outlet, and delivered.</p>
-        <div class="tag-row">
-          <span class="tag" style="background:var(--bg4); color:var(--c4)">UNIQUE POSITION</span>
-          <span class="tag" style="background:var(--bg2); color:var(--c2)">STORY &amp; BRAND BUILDER</span>
-        </div>
-        <div class="ratio">Expected: invest 100k → roughly 2–4k net per month initially, rising with the fresh-food channel</div>
-        <div class="kv"><b>Why it works</b>China proved it loves baked handheld food — frozen flatbread and filled-pastry categories are huge and growing, yet no one offers our specific fusion. Proven demand, empty shelf.</div>
-        <div class="kv"><b>Success criteria</b>The fresh/heated channel (kiosk or counter) where a heated piece earns many times its cost; a frozen range built for multi-pack shipping.</div>
-        <div class="kv"><b>Failure points to avoid</b>Competing with mass frozen flatbreads on price; single-piece frozen shipping (delivery cost eats the product); opening an outlet before the kitchen is proven.</div>
-        <div class="kv"><b>Growth</b>Frozen range → kiosk → several outlets → wholesale to convenience stores and cafés.</div>
-        <div class="kv"><b>Our roles</b>At the start: recipes are ours and initial production is supervised hands-on; branding and online selling are ours. As it grows: hired bakers and a kitchen manager run the line, we own quality control, product development and the retail side — by design, the kitchen works for us rather than us for the kitchen.</div>
-        <div class="kv"><b>Working around the language</b>Kitchen staff work from recipes, photos and weights — production speaks in numbers, not words. One Chinese-speaking baker or manager is the bridge to staff and suppliers; customers are reached entirely through screens. The flavours themselves are the translator: familiar Chinese tastes in a new format.</div>
+        <p>A production kitchen making manakeesh, empanadas and arepas with Chinese-local toppings and fillings — carried fresh, frozen and delivered across the three channels.</p>
+        <div class="tag-row"><span class="tag hot">UNIQUE POSITION</span><span class="tag">STORY &amp; STREET PRESENCE</span></div>
+        <div class="ratio">Expected: invest 100k → roughly 2–4k net per month initially, rising with the outlet/franchise channel</div>
+        <div class="kv"><b>Why it works</b>China proved it loves baked handheld food — frozen flatbread and filled-pastry categories are huge and growing, yet no one offers our fusion. Proven demand, empty shelf.</div>
+        <div class="kv"><b>Success criteria</b>The fresh/heated channel, where a heated piece earns many times its cost; a frozen range built for multi-pack shipping.</div>
+        <div class="kv"><b>Failure points to avoid</b>Competing with mass frozen flatbreads on price; single-piece frozen shipping; opening an outlet before the kitchen is proven.</div>
+        <div class="kv"><b>Growth</b>Kitchen → frozen range online → first kiosk/outlet → distribution to restaurants and supermarkets → franchise.</div>
+        <div class="kv"><b>Our roles</b>Start: recipes ours, production supervised hands-on, branding and online selling ours. Growth: hired bakers and a kitchen manager run the line; we own quality, product development and retail — the kitchen works for us, not us for the kitchen.</div>
+        <div class="kv"><b>Language</b>Kitchens speak in recipes, photos and weights. One Chinese-speaking baker or manager bridges staff and suppliers; customers are reached entirely through screens. The flavours themselves are the translator.</div>
         <div class="kv"><b>Time to set up</b>About 4–5 months including licensing and recipe trials.</div>
         <ul class="stages">
-          <li>Stage 1 — kitchen, frozen six-packs online, recipe testing at a weekend market stall.</li>
-          <li>Stage 2 — first kiosk with the best-selling three items.</li>
-          <li>Stage 3 — wholesale accounts; second outlet.</li>
+          <li>Stage 1 — kitchen, frozen six-packs online, weekend market stall for recipe testing.</li>
+          <li>Stage 2 — first kiosk with the three best sellers.</li>
+          <li>Stage 3 — wholesale accounts; second outlet; franchise model.</li>
         </ul>
       </div>
     </details>
 
     <details>
-      <summary><span class="icon" style="background:var(--bg2)">🍊</span>3 · Juice &amp; plant drinks<span class="arrow">▶</span></summary>
+      <summary><span class="icon">🍊</span>3 · Juice &amp; plant drinks<span class="arrow">▶</span></summary>
       <div class="body">
-        <p>Bottled fresh juice and plant-based drinks produced under our own brand — the bottled-drink category carries the healthiest margins in China's beverage trade, and pairs naturally with the coffee brand and the bakery's retail channel.</p>
-        <div class="tag-row">
-          <span class="tag" style="background:var(--bg2); color:var(--c2)">NATURAL BRAND EXTENSION</span>
-        </div>
-        <div class="ratio">Expected: evaluated alongside coffee — shares its equipment scale and selling channels</div>
-        <div class="kv"><b>Why it works</b>Bottled drinks are the one food category where branded producers keep strong margins, and cold-pressed juice fits the premium health trend.</div>
-        <div class="kv"><b>Failure points to avoid</b>Short shelf life without cold-chain discipline; launching wide instead of two or three signature bottles.</div>
-        <div class="kv"><b>Our roles</b>Ours from day one: brand, formulas and the online business. Bottling and packing are staffed — this line is designed to need us only at the tasting table and the desk.</div>
-        <div class="kv"><b>Working around the language</b>The same screen-first model as coffee: contract bottling or a small staffed line, fixed supplier prices, online selling. No daily spoken Chinese needed.</div>
-        <div class="kv"><b>Time to set up</b>Piloted after the coffee line is running, using the same licences and channels.</div>
+        <p>Bottled fresh juice and plant-based drinks under our own brand — the bottled-drink category carries the healthiest margins in China's beverage trade.</p>
+        <div class="ratio pending">Numbers not yet evaluated — an expansion line riding on the same three channels, piloted after the first two lines are running.</div>
+        <div class="kv"><b>Why it works</b>Branded bottled drinks keep strong margins, and cold-pressed juice fits the premium health trend. Needs cold-chain discipline and two or three signature bottles, not a wide range.</div>
+        <div class="kv"><b>Our roles &amp; language</b>Brand, formulas and online business ours; bottling and packing staffed. Same screen-first model as coffee.</div>
       </div>
     </details>
 
     <details>
-      <summary><span class="icon" style="background:var(--bg5)">🍯</span>4 · Packaged foods<span class="arrow">▶</span></summary>
+      <summary><span class="icon">🍯</span>4 · Packaged foods<span class="arrow">▶</span></summary>
       <div class="body">
-        <p>Shelf-stable specialty foods — dried fruits, roasted nuts, preserves — bought at origin and packed under our brand. The quiet fourth leg: simple to run, complements the same online shop, and keeps the production licence working year-round.</p>
-        <div class="tag-row">
-          <span class="tag" style="background:var(--bg5); color:var(--c5)">STEADY BASE</span>
-        </div>
-        <div class="ratio">Expected: a supporting line — margins moderate, effort low once running</div>
-        <div class="kv"><b>Why it works</b>Origin-direct packaged goods have proven online demand and no fresh-logistics risk.</div>
-        <div class="kv"><b>Failure points to avoid</b>Generic commodity packing — only a distinct product story earns the margin.</div>
-        <div class="kv"><b>Our roles</b>Entirely managerial and online — sourcing trips at origin, brand and shop. Packing is a staffed bench job; nothing here requires our hands on a production line.</div>
-        <div class="kv"><b>Working around the language</b>The simplest of the four: origin suppliers work with sample bags and prices, not conversations; selling is all online. AI translation handles the paperwork.</div>
-        <div class="kv"><b>Time to set up</b>Weeks, once the company and licences exist.</div>
+        <p>Shelf-stable specialty foods — dried fruits, roasted nuts, preserves — bought at origin and packed under our brand.</p>
+        <div class="ratio pending">Numbers not yet evaluated — an expansion line riding on the same three channels; simple to run once the company and licences exist.</div>
+        <div class="kv"><b>Why it works</b>Origin-direct packaged goods have proven online demand and no fresh-logistics risk. Only a distinct product story earns the margin — generic commodity packing is the failure point.</div>
+        <div class="kv"><b>Our roles &amp; language</b>Entirely managerial and online — sourcing trips, brand, shop. Packing is a staffed bench job.</div>
       </div>
     </details>
   </section>
 
   <section class="block">
-    <h2 class="sec"><span class="dot" style="background:var(--c2)"></span>What they share</h2>
-    <p class="lede">The four businesses are one system, not four bets: one company, one production base, one online storefront.</p>
+    <h2 class="sec"><span class="dot" style="background:var(--honey)"></span>The three distribution channels</h2>
+    <p class="lede">One sales layer shared by all four lines. Channels open in order — never all at once.</p>
 
     <details>
-      <summary><span class="icon" style="background:var(--bg3)">🧩</span>The common foundation<span class="arrow">▶</span></summary>
+      <summary><span class="icon">📱</span>Channel 1 · E-commerce<span class="arrow">▶</span></summary>
+      <div class="body"><p>Our own online shop plus the big platforms and delivery apps. Every line starts here: lowest cost, widest reach, no premises. Content-driven selling, not paid ads.</p></div>
+    </details>
+    <details>
+      <summary><span class="icon">🏢</span>Channel 2 · Wholesale &amp; distribution<span class="arrow">▶</span></summary>
+      <div class="body"><p>Supplying restaurants, cafés, supermarkets and convenience stores. Lower margin per unit, but volume and shelf presence — and it builds the relationships the third channel rides on.</p></div>
+    </details>
+    <details>
+      <summary><span class="icon">🏪</span>Channel 3 · Retail outlet &amp; franchise<span class="arrow">▶</span></summary>
+      <div class="body"><p>A direct shop — starting with a kiosk or counter, growing into an outlet, and in time a franchise model. The highest-margin channel for fresh product, and the public face of the brands.</p></div>
+    </details>
+  </section>
+
+  <section class="block">
+    <h2 class="sec"><span class="dot" style="background:var(--caramel)"></span>The common foundation</h2>
+
+    <details>
+      <summary><span class="icon">🧩</span>What all four lines share<span class="arrow">▶</span></summary>
       <div class="body">
         <div class="kv"><b>Production, not reselling</b>We own what we make. That is what keeps margins, builds a brand with resale value, and qualifies for the investment-friendly registration routes.</div>
-        <div class="kv"><b>Online first, storefront second</b>Every product sells through our own online shop from day one; physical outlets are added only where a product proves itself.</div>
-        <div class="kv"><b>Residency grows from the business</b>The stay in China is built on our own company and its operation — independent of anything else, and designed to last as long as the business does, fully within the rules.</div>
-        <div class="kv"><b>Exit-ready by design</b>Equipment, brand and inventory hold resale value — every business was judged on the question: what do we own, and who buys it when we leave?</div>
+        <div class="kv"><b>Online first, storefront second</b>Channel 1 from day one; physical outlets only where a line proves itself.</div>
+        <div class="kv"><b>Residency grows from the business</b>The stay in China is built on our own company and its operation — independent, and designed to last as long as the business does, fully within the rules.</div>
+        <div class="kv"><b>Exit-ready by design</b>Equipment, brand and inventory hold resale value — every line was judged on: what do we own, and who buys it when we leave?</div>
+        <div class="kv"><b>Designed around us</b>Hands-on at the start, management and commerce as it grows — hired staff carry the physical production, so the business never depends on us standing in it.</div>
+        <div class="kv"><b>The language barrier is bypassed by structure</b>Customers are met on screens; kitchens and roasteries run on recipes, photos and weights; AI translation handles contracts and paperwork. A bilingual operations manager — a standard first hire — bridges staff and supplier negotiations, and instant-translation headsets cover everything face-to-face. With that layer in place, the language barrier does not limit any of these lines or channels.</div>
       </div>
     </details>
   </section>
 
   <section class="block">
-    <h2 class="sec"><span class="dot" style="background:var(--c4)"></span>Next in line — identified, awaiting a deeper look</h2>
-    <p class="lede">Opportunities the research surfaced that look promising but have not yet been examined in depth. They are the natural next questions.</p>
-
+    <h2 class="sec"><span class="dot" style="background:var(--warn)"></span>Next in line — identified, awaiting a deeper look</h2>
     <details>
-      <summary><span class="icon" style="background:var(--bg3)">🛒</span>E-commerce supply-chain services<span class="arrow">▶</span></summary>
-      <div class="body"><p>Selling is crowded; helping sellers is not. Services around the millions of small online shops — product photography, store setup, listing management, packaging — are paid in fees rather than margins and can start from a desk. A natural fit for the online skills the four businesses will build anyway.</p></div>
-    </details>
-
-    <details>
-      <summary><span class="icon" style="background:var(--bg1)">🏠</span>Household &amp; community services<span class="arrow">▶</span></summary>
-      <div class="body"><p>Cleaning, care and home services sit on the official encouraged list for foreign investors — an advantage almost no consumer business enjoys. Likely built on hired local teams with us in management. Needs a dedicated study on licensing and staffing before any judgement.</p></div>
+      <summary><span class="icon">🛒</span>E-commerce supply-chain services<span class="arrow">▶</span></summary>
+      <div class="body"><p>Selling is crowded; helping sellers is not. Services around the millions of small online shops — photography, store setup, listing management, packaging — are paid in fees rather than margins and can start from a desk. A natural fit for the online skills the four lines will build anyway.</p></div>
     </details>
   </section>
 
   <section class="block">
-    <h2 class="sec"><span class="dot" style="background:var(--c5)"></span>Conclusion</h2>
+    <h2 class="sec"><span class="dot" style="background:var(--roast)"></span>Conclusion</h2>
     <p class="lede">
-      The screening did its job: from dozens of possibilities to four businesses that fit our hands — producible, brandable, sellable online, and resilient.
-      Coffee carries the income; the fusion bakery carries the story and the street presence; juice and packaged foods round out the same shop.
-      The direction is set and the foundation is researched. What remains is choosing the city block by block and putting the first kitchen on the ground.
+      That is where the research stands today — a working direction, not a conclusion.
+      These four lines look strongest on what we have found so far, and each carries open questions that the next phase of work will need to answer before anything is committed.
+      The next steps are clear: deepen the numbers on the two expansion lines, choose the city, and test the first products on the ground — revising all of it as reality answers back.
     </p>
   </section>
 
